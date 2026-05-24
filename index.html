@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="A personal, heartfelt digital reward for Baby Zia — celebrating the end of exams with love and admiration.">
+  <title>For You, Baby Zia 🦋</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Ambient particle canvas -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Confetti layer -->
+  <div class="confetti-container" id="confetti-container" aria-hidden="true"></div>
+
+  <!-- ======================== PAGE WRAPPER ======================== -->
+  <div class="page-wrapper">
+
+    <!-- ====== HERO SECTION ====== -->
+    <section class="hero" id="hero">
+
+      <!-- 3D CSS Butterfly -->
+      <div class="butterfly-hero" aria-hidden="true">
+        <div class="butterfly-3d">
+          <div class="butterfly-3d__body"></div>
+          <div class="wing wing--upper-left"></div>
+          <div class="wing wing--upper-right"></div>
+          <div class="wing wing--lower-left"></div>
+          <div class="wing wing--lower-right"></div>
+        </div>
+      </div>
+
+      <p class="label-text hero__label">a digital gift, made with love</p>
+
+      <h1 class="heading-display hero__title">
+        For You,
+        <span class="hero__name">Baby Zia</span>
+      </h1>
+
+      <p class="hero__subtitle body-text">
+        You did it baby! You conquered your exams. Now this reward is all yours.
+      </p>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-text">Scroll down babyyy</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+
+    <!-- ====== WHY YOU DESERVE THIS ====== -->
+    <section class="content-section why-section" id="why">
+      <div class="section-inner">
+        <span class="section-number reveal">01</span>
+        <h2 class="heading-section reveal">
+          Why You Deserve This<span class="accent-dot">.</span>
+        </h2>
+        <p class="body-text reveal">
+          Because you stayed up late studying when you wanted to rest. Because you pushed through the hard days and the
+          long nights. Because even when it felt impossible, you kept going quietly, bravely, and persistently. You gave
+          everything you had on this semester, and now it's time for me to give something back to you.
+        </p>
+
+        <!-- Decorative tulip -->
+        <div class="tulip-decoration reveal" aria-hidden="true">
+          <svg viewBox="0 0 60 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Stem -->
+            <path d="M30 50 L30 115" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"
+              class="tulip-sway" />
+            <!-- Left leaf -->
+            <path d="M30 80 Q15 70 20 55" stroke="rgba(255,255,255,0.3)" stroke-width="1" fill="none"
+              class="tulip-sway tulip-sway--delayed" />
+            <!-- Right leaf -->
+            <path d="M30 90 Q45 80 40 65" stroke="rgba(255,255,255,0.3)" stroke-width="1" fill="none"
+              class="tulip-sway tulip-sway--slow" />
+            <!-- Petals -->
+            <path d="M30 50 Q20 30 15 20 Q20 10 30 15 Q30 10 30 5 Q30 10 30 15 Q40 10 45 20 Q40 30 30 50Z"
+              stroke="rgba(255,255,255,0.5)" stroke-width="1" fill="rgba(255,138,61,0.08)" />
+            <!-- Center petal line -->
+            <path d="M30 15 L30 45" stroke="rgba(255,255,255,0.2)" stroke-width="0.5" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====== THINGS I ADMIRE ====== -->
+    <section class="content-section admire-section" id="admire">
+      <div class="section-inner">
+        <span class="section-number reveal">02</span>
+        <h2 class="heading-section reveal">
+          Things I Admire About You<span class="accent-dot">.</span>
+        </h2>
+
+        <div class="admire-grid reveal-stagger reveal">
+
+          <!-- Card 1 -->
+          <div class="admire-card">
+            <span class="admire-card__number">i.</span>
+            <p class="admire-card__text">I admire your strength to keep going no matter what.</p>
+            <svg class="admire-card__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" />
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" transform="scale(-1,1) translate(-24,0)" />
+            </svg>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="admire-card">
+            <span class="admire-card__number">ii.</span>
+            <p class="admire-card__text">I admire your kind and loving heart.</p>
+            <svg class="admire-card__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" />
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" transform="scale(-1,1) translate(-24,0)" />
+            </svg>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="admire-card">
+            <span class="admire-card__number">iii.</span>
+            <p class="admire-card__text">I admire your determination to chase your goals.</p>
+            <svg class="admire-card__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" />
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" transform="scale(-1,1) translate(-24,0)" />
+            </svg>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="admire-card">
+            <span class="admire-card__number">iv.</span>
+            <p class="admire-card__text">I admire your courage, and I'll always support you.</p>
+            <svg class="admire-card__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" />
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" transform="scale(-1,1) translate(-24,0)" />
+            </svg>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="admire-card">
+            <span class="admire-card__number">v.</span>
+            <p class="admire-card__text">And I hope you always remember that I'll be here supporting you through
+              everything.</p>
+            <svg class="admire-card__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" />
+              <path d="M12 3C9 3 7 5 7 7.5C7 12 12 15 12 15S17 12 17 7.5C17 5 15 3 12 3Z" stroke="rgba(255,255,255,0.5)"
+                stroke-width="1" transform="scale(-1,1) translate(-24,0)" />
+            </svg>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====== THIS IS YOUR REWARD ====== -->
+    <section class="content-section reward-section" id="reward">
+      <div class="section-inner">
+        <span class="section-number reveal">03</span>
+        <h2 class="heading-section reveal">
+          This Is For You<span class="accent-dot">.</span>
+        </h2>
+
+        <div class="reward-card reveal">
+          <!-- Mini butterfly -->
+          <svg class="reward-card__butterfly" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+            <path d="M30 20 Q20 10 15 15 Q10 20 15 28 Q20 35 30 30Z" fill="rgba(255,255,255,0.6)"
+              stroke="rgba(255,138,61,0.3)" stroke-width="0.5" />
+            <path d="M30 20 Q40 10 45 15 Q50 20 45 28 Q40 35 30 30Z" fill="rgba(255,255,255,0.6)"
+              stroke="rgba(255,138,61,0.3)" stroke-width="0.5" />
+            <path d="M30 28 Q22 30 18 35 Q20 38 28 35Z" fill="rgba(255,255,255,0.4)" stroke="rgba(255,138,61,0.2)"
+              stroke-width="0.5" />
+            <path d="M30 28 Q38 30 42 35 Q40 38 32 35Z" fill="rgba(255,255,255,0.4)" stroke="rgba(255,138,61,0.2)"
+              stroke-width="0.5" />
+            <line x1="30" y1="20" x2="30" y2="40" stroke="rgba(255,255,255,0.5)" stroke-width="1"
+              stroke-linecap="round" />
+            <line x1="30" y1="20" x2="26" y2="14" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"
+              stroke-linecap="round" />
+            <line x1="30" y1="20" x2="34" y2="14" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"
+              stroke-linecap="round" />
+          </svg>
+
+          <p class="label-text" style="margin-bottom: 16px;">made with love</p>
+          <h3 class="reward-card__title">This Entire Page Is Your Reward</h3>
+          <p class="reward-card__text">
+            Every word written here, every animation you see, every detail carefully placed, all of it was created just
+            for you. This isn't just a website rather it's a letter built to remind you how amazing you
+            are.
+          </p>
+
+          <div class="reward-card__divider"></div>
+          <p class="reward-card__signature">— with all my heart</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====== SWEET SURPRISE ====== -->
+    <section class="content-section surprise-section" id="surprise">
+      <div class="section-inner">
+        <span class="section-number reveal">04</span>
+        <h2 class="heading-section reveal">
+          A Little Surprise<span class="accent-dot">.</span>
+        </h2>
+        <p class="body-text reveal" style="text-align:center; margin-bottom: 8px;">
+          I wrote something just for you. Tap to open it.
+        </p>
+
+        <div class="envelope-container reveal">
+          <!-- Envelope visual -->
+          <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open secret letter">
+            <div class="envelope__flap"></div>
+            <div class="envelope__seal">
+              <!-- Heart icon -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+            </div>
+            <div class="envelope__body"></div>
+            <div class="envelope__inner-paper"></div>
+          </div>
+
+          <!-- CTA Button -->
+          <button class="surprise-btn" id="open-letter-btn" aria-label="Open your secret message">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+            Open Your Secret Letter
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====== OUTRO ====== -->
+    <footer class="content-section outro" id="outro">
+      <div class="section-inner">
+
+        <!-- Final tulip + butterfly illustration -->
+        <div class="outro__tulip-butterfly reveal" aria-hidden="true">
+          <svg viewBox="0 0 100 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Tulip stem -->
+            <path d="M50 55 L50 135" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round" />
+            <!-- Left leaf -->
+            <path d="M50 95 Q30 85 35 68" stroke="rgba(255,255,255,0.35)" stroke-width="1" fill="none" />
+            <!-- Right leaf -->
+            <path d="M50 105 Q70 95 65 78" stroke="rgba(255,255,255,0.35)" stroke-width="1" fill="none" />
+            <!-- Tulip flower -->
+            <path d="M50 55 Q38 35 30 20 Q38 8 50 15 Q50 5 50 0 Q50 5 50 15 Q62 8 70 20 Q62 35 50 55Z"
+              stroke="rgba(255,255,255,0.6)" stroke-width="1" fill="rgba(255,138,61,0.06)" />
+            <!-- Butterfly resting on tulip -->
+            <g transform="translate(62, 22) rotate(15)">
+              <path d="M0 5 Q-8 -3 -5 0 Q-8 3 0 5Z" fill="rgba(255,255,255,0.7)" stroke="rgba(255,138,61,0.3)"
+                stroke-width="0.5" />
+              <path d="M0 5 Q8 -3 5 0 Q8 3 0 5Z" fill="rgba(255,255,255,0.7)" stroke="rgba(255,138,61,0.3)"
+                stroke-width="0.5" />
+              <line x1="0" y1="3" x2="0" y2="8" stroke="rgba(255,255,255,0.5)" stroke-width="0.5" />
+              <line x1="0" y1="3" x2="-2" y2="0" stroke="rgba(255,255,255,0.3)" stroke-width="0.3" />
+              <line x1="0" y1="3" x2="2" y2="0" stroke="rgba(255,255,255,0.3)" stroke-width="0.3" />
+            </g>
+          </svg>
+        </div>
+
+        <p class="outro__message reveal">Forever proud of you, Baby Zia.</p>
+        <p class="outro__signature reveal">With all my love 🦋</p>
+
+        <div class="outro__footer-line reveal"></div>
+        <p class="outro__heart reveal">♡</p>
+      </div>
+    </footer>
+
+  </div><!-- end .page-wrapper -->
+
+
+  <!-- ============ LETTER OVERLAY ============ -->
+  <div class="letter-overlay" id="letter-overlay" role="dialog" aria-modal="true" aria-label="Secret love letter">
+    <div class="letter-card">
+      <p class="label-text letter-card__label">a letter for you</p>
+      <div class="letter-card__body" id="letter-body"></div>
+      <button class="letter-card__close" id="close-letter-btn">Close with love</button>
+    </div>
+  </div>
+
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+
+</body>
+
+</html>
